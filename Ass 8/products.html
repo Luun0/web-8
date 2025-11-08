@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mini Online Store — Products</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="shadow-sm">
+  <nav class="navbar navbar-expand-lg navbar-light bg-white">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">MiniStore</a>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="cart.html">Cart <span id="cart-count-2" class="badge bg-primary">0</span></a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="container py-5">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h1 class="h3 mb-0">Product Catalog</h1>
+    <div>
+      <button class="btn btn-outline-secondary btn-sm filter-btn" data-category="all">All</button>
+      <button class="btn btn-outline-secondary btn-sm filter-btn" data-category="gadgets">Gadgets</button>
+      <button class="btn btn-outline-secondary btn-sm filter-btn" data-category="accessories">Accessories</button>
+    </div>
+  </div>
+
+  <div class="row g-4" id="productsGrid">
+    <div class="col-sm-6 col-md-4 product-item" data-category="gadgets" data-id="p1" data-title="Wireless Headphones" data-price="59.99" data-desc="Wireless headphones with noise cancellation.">
+      <div class="card h-100 shadow-sm">
+        <img src="img/p1.jpg" class="card-img-top" alt="p1">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Wireless Headphones</h5>
+          <p class="card-text text-muted mb-2">59.99 $</p>
+          <div class="mt-auto d-flex gap-2">
+            <button class="btn btn-outline-primary btn-sm view-btn" data-bs-toggle="modal" data-bs-target="#productModal">View</button>
+            <button class="btn btn-primary btn-sm add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-md-4 product-item" data-category="gadgets" data-id="p2" data-title="Smart Watch" data-price="79.99" data-desc="Smart watch with heart rate monitor and notifications.">
+      <div class="card h-100 shadow-sm">
+        <img src="img/p2.jpg" class="card-img-top" alt="p2">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Smart Watch</h5>
+          <p class="card-text text-muted mb-2">79.99 $</p>
+          <div class="mt-auto d-flex gap-2">
+            <button class="btn btn-outline-primary btn-sm view-btn" data-bs-toggle="modal" data-bs-target="#productModal">View</button>
+            <button class="btn btn-primary btn-sm add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-md-4 product-item" data-category="accessories" data-id="p3" data-title="Leather Wallet" data-price="29.00" data-desc="Compact and stylish leather wallet.">
+      <div class="card h-100 shadow-sm">
+        <img src="img/p3.jpg" class="card-img-top" alt="p3">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Leather Wallet</h5>
+          <p class="card-text text-muted mb-2">29.00 $</p>
+          <div class="mt-auto d-flex gap-2">
+            <button class="btn btn-outline-primary btn-sm view-btn" data-bs-toggle="modal" data-bs-target="#productModal">View</button>
+            <button class="btn btn-primary btn-sm add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-md-4 product-item" data-category="accessories" data-id="p4" data-title="Sunglasses" data-price="19.50" data-desc="Stylish sunglasses for everyday wear.">
+      <div class="card h-100 shadow-sm">
+        <img src="img/p4.jpg" class="card-img-top" alt="p4">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Sunglasses</h5>
+          <p class="card-text text-muted mb-2">19.50 $</p>
+          <div class="mt-auto d-flex gap-2">
+            <button class="btn btn-outline-primary btn-sm view-btn" data-bs-toggle="modal" data-bs-target="#productModal">View</button>
+            <button class="btn btn-primary btn-sm add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-md-4 product-item" data-category="gadgets" data-id="p5" data-title="Portable Speaker" data-price="39.90" data-desc="Portable speaker with great sound quality.">
+      <div class="card h-100 shadow-sm">
+        <img src="img/p5.jpg" class="card-img-top" alt="p5">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Portable Speaker</h5>
+          <p class="card-text text-muted mb-2">39.90 $</p>
+          <div class="mt-auto d-flex gap-2">
+            <button class="btn btn-outline-primary btn-sm view-btn" data-bs-toggle="modal" data-bs-target="#productModal">View</button>
+            <button class="btn btn-primary btn-sm add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-md-4 product-item" data-category="accessories" data-id="p6" data-title="Canvas Tote" data-price="15.00" data-desc="Eco-friendly canvas tote bag.">
+      <div class="card h-100 shadow-sm">
+        <img src="img/p6.jpg" class="card-img-top" alt="p6">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Canvas Tote</h5>
+          <p class="card-text text-muted mb-2">15.00 $</p>
+          <div class="mt-auto d-flex gap-2">
+            <button class="btn btn-outline-primary btn-sm view-btn" data-bs-toggle="modal" data-bs-target="#productModal">View</button>
+            <button class="btn btn-primary btn-sm add-to-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<div class="modal fade" id="productModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-body">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <img id="modalImage" src="img/p1.jpg" class="img-fluid rounded" alt="">
+          </div>
+          <div class="col-md-6">
+            <h5 id="modalTitle">Title</h5>
+            <p id="modalPrice" class="text-muted mb-2">Price</p>
+            <p id="modalDesc">Description</p>
+            <div class="d-flex gap-2">
+              <button class="btn btn-primary btn-sm" id="modalAdd">Add to Cart</button>
+              <button class="btn btn-outline-secondary btn-sm" data-bs-dismiss="modal">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="bg-dark text-light py-4 mt-4">
+  <div class="container d-flex justify-content-between">
+    <div>© <span id="yearProducts"></span> MiniStore</div>
+    <div>Email: Erko@gmail.com</div>
+  </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

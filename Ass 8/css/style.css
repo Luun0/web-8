@@ -1,0 +1,38 @@
+:root{
+  --primary: #0d6efd;
+  --bg-gradient-start: #0d6efd;
+  --bg-gradient-end: #6610f2;
+  --muted: #6c757d;
+}
+
+*{box-sizing: border-box;}
+body{
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: #f8f9fa;
+  color: #222;
+  -webkit-font-smoothing: antialiased;
+}
+
+.hero{
+  background: linear-gradient(135deg, var(--bg-gradient-start), var(--bg-gradient-end));
+  color: white;
+  border-radius: 6px;
+}
+
+/* feature boxes */
+.feature{ background: white; }
+
+/* cards */
+.card{ border: none; }
+.card-img-top{ height: 220px; object-fit: cover; }
+
+/* small screens */
+@media (max-width: 576px){
+  .card-img-top{ height: 160px; }
+}
+
+/* footer */
+footer{ font-size: 0.9rem; }
+
+/* subtle hover */
+.card:hover{ transform: translateY(-4px); transition: 0.18s ease; }
